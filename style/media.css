@@ -1,0 +1,173 @@
+@media (max-width:1400px) {}
+
+@media (max-width:1200px) {
+  .collection__right img {
+    max-width: 555px;
+  }
+
+  .collection__item {
+    margin-bottom: 80px;
+    max-width: 992px;
+    padding: 20px;
+    max-height: 570px;
+  }
+
+  .collection__text {
+    margin-bottom: 10px;
+  }
+
+  .perfume__text {
+    font-size: 25px;
+  }
+
+  .nav {
+    padding: 20px 20px;
+  }
+}
+
+@media (max-width:992px) {
+  .collection__text {
+    font-size: 20px;
+    margin-right: 20;
+  }
+
+  .collection__sctitle {
+    font-size: 30px;
+    margin-bottom: 20px;
+    margin-right: 30px;
+  }
+
+  .collection__right img {
+    max-width: 390px;
+    max-height: 400px;
+  }
+
+  .collection__item {
+    margin-bottom: 50px;
+  }
+
+  .perfume__text {
+    padding: 10px;
+    font-size: 20px;
+  }
+
+  .hero__title {
+    font-size: 80px;
+  }
+
+  .hero__btn {
+    max-width: 150px;
+  }
+
+  .hero {
+    max-height: 550px;
+  }
+
+  .nav {
+    padding: 20px;
+  }
+
+  .perfume__title,
+  .collection__title {
+    margin-top: 50px;
+    margin-bottom: 30px;
+    font-size: 35px;
+  }
+}
+
+@media (max-width:768px) {
+  .collection__right img {
+    max-width: 300px;
+    max-height: 340px;
+  }
+
+  .collection__sctitle {
+    margin-bottom: 20px;
+    margin-right: 20px;
+    font-size: 23px;
+  }
+
+  .collection__text {
+    margin-bottom: 20px;
+    margin-right: 20px;
+    font-size: 15px;
+  }
+
+  .collection__btn {
+    max-width: 100px;
+    max-height: 50px;
+    font-size: 15px;
+  }
+
+  .perfume__text {
+    font-size: 18px;
+  }
+
+  .hero {
+    max-height: 500px;
+  }
+
+  .hero__title {
+    font-size: 70px;
+  }
+
+  .hero__btn {
+    max-width: 120px;
+    font-size: 16px;
+    max-height: 60px;
+  }
+
+  .nav {
+    flex-direction: column;
+  }
+}
+
+@media (max-width:576px) {
+  .collection__item {
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    text-align: center;
+  }
+
+  .collection__btn {
+    align-items: center;
+    margin: 0 auto;
+    margin-bottom: 20px;
+  }
+
+  .collection__right img {
+    margin: 0 auto;
+    max-width: 350px;
+    max-height: 270px;
+  }
+
+  .perfume__text {
+    font-size: 15px;
+  }
+
+  .hero__title {
+    font-size: 50px;
+  }
+
+  .nav {
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+  }
+
+  nav ul {
+    padding: 10px;
+    max-height: 220px;
+  }
+
+  .list__link{
+    font-size: 15px;
+  }
+}
+
+@media (max-width:390px) {
+  .list__link{
+    font-size: 10px;
+  }
+}
